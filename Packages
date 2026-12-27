@@ -1,12 +1,12 @@
 Package: vine
-Version: 1.1
+Version: 1.2
 Architecture: all
 Maintainer: bigfanoe-web <bigfanoe-web@github.com>
-Filename: ./vine_1.1_all.deb
-Size: 956
-MD5sum: 466eb1a9b82f70cfe4feec12e4a7ae34
-SHA1: b2af2f9edd729283c41c80e430e05df2a8b6414a
-SHA256: d3c90c3d00b71829188f9d73afce7db3c6f321b85e6fd82d30150fdea1ee07ea
+Filename: ./vine_1.2_all.deb
+Size: 960
+MD5sum: de8abb80bca9b266bb27acd88f9c52c5
+SHA1: 94fee31cf5e52d667b7779f6e4e75f7e21aac35b
+SHA256: d2c6b66ff8db992dbc48467da613f9a23899cc71b259d8709f18f85379486530
 Section: custom
 Priority: optional
 Description: You stupid! Bet you won't say it to my face, on Snapchat, or in class.
