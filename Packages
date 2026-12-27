@@ -1,0 +1,13 @@
+Package: vine
+Version: 1.0
+Architecture: all
+Maintainer: Your Name <you@example.com>
+Filename: ./vine_1.0_all.deb
+Size: 804
+MD5sum: 1fde27d487993a6194905cabc5417316
+SHA1: b32b24d6a305def24068191bc9f9b6634b0995e9
+SHA256: 522f605784185ddb97bc6986810695496a6dda1d0cea7c8c7aeec9ea4d232bcf
+Section: custom
+Priority: optional
+Description: Outputs a classic Vine meme quote.
+
