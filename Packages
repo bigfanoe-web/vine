@@ -1,13 +1,13 @@
 Package: vine
-Version: 1.0
+Version: 1.1
 Architecture: all
-Maintainer: Your Name <you@example.com>
-Filename: ./vine_1.0_all.deb
-Size: 804
-MD5sum: 1fde27d487993a6194905cabc5417316
-SHA1: b32b24d6a305def24068191bc9f9b6634b0995e9
-SHA256: 522f605784185ddb97bc6986810695496a6dda1d0cea7c8c7aeec9ea4d232bcf
+Maintainer: bigfanoe-web <bigfanoe-web@github.com>
+Filename: ./vine_1.1_all.deb
+Size: 956
+MD5sum: 466eb1a9b82f70cfe4feec12e4a7ae34
+SHA1: b2af2f9edd729283c41c80e430e05df2a8b6414a
+SHA256: d3c90c3d00b71829188f9d73afce7db3c6f321b85e6fd82d30150fdea1ee07ea
 Section: custom
 Priority: optional
-Description: Outputs a classic Vine meme quote.
+Description: You stupid! Bet you won't say it to my face, on Snapchat, or in class.
 
